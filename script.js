@@ -1,13 +1,14 @@
 const myLibrary = [];
 
-function Book(title, author) {
+function Book(title, author, id) {
     this.title = title;
     this.author = author;
+    this.id = id;
 }
 
 function addBookToLibrary(title, author) {
-    // take params, create a book then store it in the array
-    const book = new Book(title, author);
+    const id = crypto.randomUUID();
+    const book = new Book(title, author, id);
     myLibrary.push(book);
 }
 
