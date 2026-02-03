@@ -19,3 +19,8 @@ addBookToLibrary("Overlord", "Kugane Maruyama");
 for(const book of myLibrary) {
     console.log(book);
 }
+
+const addBook = document.querySelector("#addBook");
+addBook.addEventListener("click", () => {
+    
+});
