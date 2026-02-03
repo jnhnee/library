@@ -20,7 +20,14 @@ for(const book of myLibrary) {
     console.log(book);
 }
 
-const addBook = document.querySelector("#addBook");
-addBook.addEventListener("click", () => {
-    
+const openForm = document.getElementById("openForm");
+const closeForm = document.getElementById("closeForm");
+const form = document.querySelector("form");
+
+openForm.addEventListener("click", () => {
+    form.classList.add("open");
+});
+
+closeForm.addEventListener("click", () =>{
+    form.classList.remove("open");
 });

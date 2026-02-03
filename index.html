@@ -10,24 +10,26 @@
     <div class="container">
         <header>
             <h1>My Library</h1>
-            <button id="addBook">+ Add Book</button>
+            <button id="openForm">+ Add Book</button>
         </header>
     </div>
-    <form id="addForm">
-        <h2>Add A Book</h2>
-        <div class="extra">
-            <label for="addTitle">Title:*</label>
-            <input type="text" id="addTitle" required>
-        </div>
-        <div class="extra">
-            <label for="addAuthor">Author:*</label>
-            <input type="text" id="addAuthor" required>
-        </div>
-        <div id="completeForm">
-            <button>Submit</button>
-            <button>Cancel</button>
-        </div>
-    </form>
+    <div id="addForm">
+        <form>
+            <h2>Add A Book</h2>
+            <div class="extra">
+                <label for="addTitle">Title:*</label>
+                <input type="text" id="addTitle" required>
+            </div>
+            <div class="extra">
+                <label for="addAuthor">Author:*</label>
+                <input type="text" id="addAuthor" required>
+            </div>
+            <div id="completeForm">
+                <button id="submitForm">Submit</button>
+                <button id="closeForm">Cancel</button>
+            </div>
+        </form>
+    </div>
     <script src="script.js"></script>
 </body>
 </html>
