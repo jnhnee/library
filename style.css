@@ -3,3 +3,22 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body {
+    color: #e0e0e0;
+    min-height: 100vh;
+    background: linear-gradient(360deg,rgba(44, 42, 56, 1) 0%, rgba(16, 18, 16, 1) 100%, rgba(237, 221, 83, 1) 100%);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+}
