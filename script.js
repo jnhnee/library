@@ -73,9 +73,20 @@ form.addEventListener("submit", (e) => {
 
     const book = new Book(title, author, crypto.randomUUID());
     myLibrary.push(book);
-    createBook(book);
+    createCard(book);
 
     form.reset();
     form.classList.remove("open");
 });
 
+function deleteBook(id) {
+    const index = myLibrary.findIndex(book => book.id === id);
+    if (index !== -1) {
+        myLibrary.splice(index, 1);
+    }
+
+    const card = document.querySelector(`[data-id="${id}"]`);
+    if (card) {
+        card.remove();
+    }
+}
